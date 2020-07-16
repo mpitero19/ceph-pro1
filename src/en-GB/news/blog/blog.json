@@ -1,4 +1,4 @@
 {
   "layout": "article",
-  "permalink": "/{{ locale }}/news/blog/{{ title | slug }}/"
+  "permalink": "/{{ locale }}/news/blog/{{ page.fileSlug }}/"
 }
