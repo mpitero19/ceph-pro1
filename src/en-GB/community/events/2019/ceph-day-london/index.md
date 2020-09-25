@@ -1,6 +1,7 @@
 ---
 title: Ceph Day London
 date: 2019-10-24
+end: 2019-10-24
 ---
 
 # {{ title }}
