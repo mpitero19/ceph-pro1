@@ -41,7 +41,7 @@
 <h1>{{ title }} "{{ tag }}"</h1>
 
 {% set pressReleaseLocaleTag = locale + '-press-release' %}
-{% set pressReleaseCategories = collections[tag] | collectionIncludesTag(pressReleaseLocaleTag) %}
+{% set pressReleaseCategories = collections[tag] | collectionIncludesTag(pressReleaseLocaleTag) | reverse %}
 
 <ul class="ul grid grid--cols-4">
   {% for item in pressReleaseCategories %}
