@@ -6,7 +6,7 @@
 
 At the beginning of all blog posts, there's a block of data wrapped with ---. This is called frontmatter, and defines data specific to that page in the site.
 
-The frontmatter data is written in [YAML format](https://yaml.org/) using `key: value` pairs. Frontmatter for the Blog post pages follows a specific schema:
+The frontmatter data is written in [YAML format](https://yaml.org/) using `key: value` pairs. Frontmatter for the blog post pages follows a specific schema:
 
 ```yaml
 ---
@@ -127,7 +127,7 @@ title: Don't repeat yourself
 
 ## Blog post structure
 
-The contents of the case studies can all be found in the `src/locale/solutions/case-studies/` directory. Any folder/page created within this directory will generate a web page in the site.
+The contents of the blog posts can all be found in the `src/locale/news/blog/yyyy/` directories. Any folder/page created within these directories will generate a web page in the site.
 
 ### Folders and file naming
 
